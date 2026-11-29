@@ -1,0 +1,450 @@
+[
+  {
+    "edge_id": "e001",
+    "from_airport": "ADZ",
+    "to_airport": "BOG",
+    "bag_count": 1062,
+    "avg_weight_kg": 19.62,
+    "lost_frac": 0.0188
+  },
+  {
+    "edge_id": "e002",
+    "from_airport": "ADZ",
+    "to_airport": "CLO",
+    "bag_count": 467,
+    "avg_weight_kg": 19.07,
+    "lost_frac": 0.0193
+  },
+  {
+    "edge_id": "e003",
+    "from_airport": "ADZ",
+    "to_airport": "MEO",
+    "bag_count": 2049,
+    "avg_weight_kg": 19.49,
+    "lost_frac": 0.0229
+  },
+  {
+    "edge_id": "e004",
+    "from_airport": "ADZ",
+    "to_airport": "PEI",
+    "bag_count": 1530,
+    "avg_weight_kg": 19.27,
+    "lost_frac": 0.0229
+  },
+  {
+    "edge_id": "e005",
+    "from_airport": "ATL",
+    "to_airport": "BOG",
+    "bag_count": 1013,
+    "avg_weight_kg": 19.43,
+    "lost_frac": 0.0
+  },
+  {
+    "edge_id": "e006",
+    "from_airport": "BAQ",
+    "to_airport": "ADZ",
+    "bag_count": 756,
+    "avg_weight_kg": 19.38,
+    "lost_frac": 0.0132
+  },
+  {
+    "edge_id": "e007",
+    "from_airport": "BAQ",
+    "to_airport": "BOG",
+    "bag_count": 6764,
+    "avg_weight_kg": 19.64,
+    "lost_frac": 0.0028
+  },
+  {
+    "edge_id": "e008",
+    "from_airport": "BAQ",
+    "to_airport": "CTG",
+    "bag_count": 1692,
+    "avg_weight_kg": 19.27,
+    "lost_frac": 0.0242
+  },
+  {
+    "edge_id": "e009",
+    "from_airport": "BAQ",
+    "to_airport": "MDE",
+    "bag_count": 453,
+    "avg_weight_kg": 18.84,
+    "lost_frac": 0.0221
+  },
+  {
+    "edge_id": "e010",
+    "from_airport": "BAQ",
+    "to_airport": "MEO",
+    "bag_count": 832,
+    "avg_weight_kg": 19.7,
+    "lost_frac": 0.0252
+  },
+  {
+    "edge_id": "e011",
+    "from_airport": "BAQ",
+    "to_airport": "PEI",
+    "bag_count": 726,
+    "avg_weight_kg": 19.57,
+    "lost_frac": 0.0413
+  },
+  {
+    "edge_id": "e012",
+    "from_airport": "BAQ",
+    "to_airport": "UIO",
+    "bag_count": 1216,
+    "avg_weight_kg": 19.7,
+    "lost_frac": 0.0288
+  },
+  {
+    "edge_id": "e013",
+    "from_airport": "BOG",
+    "to_airport": "BAQ",
+    "bag_count": 1180,
+    "avg_weight_kg": 19.45,
+    "lost_frac": 0.022
+  },
+  {
+    "edge_id": "e014",
+    "from_airport": "BOG",
+    "to_airport": "CLO",
+    "bag_count": 1280,
+    "avg_weight_kg": 19.3,
+    "lost_frac": 0.0281
+  },
+  {
+    "edge_id": "e015",
+    "from_airport": "BOG",
+    "to_airport": "CTG",
+    "bag_count": 961,
+    "avg_weight_kg": 19.29,
+    "lost_frac": 0.0073
+  },
+  {
+    "edge_id": "e016",
+    "from_airport": "BOG",
+    "to_airport": "MEO",
+    "bag_count": 718,
+    "avg_weight_kg": 19.19,
+    "lost_frac": 0.0097
+  },
+  {
+    "edge_id": "e017",
+    "from_airport": "BOG",
+    "to_airport": "UIO",
+    "bag_count": 2083,
+    "avg_weight_kg": 19.22,
+    "lost_frac": 0.0346
+  },
+  {
+    "edge_id": "e018",
+    "from_airport": "CCS",
+    "to_airport": "BOG",
+    "bag_count": 2850,
+    "avg_weight_kg": 19.42,
+    "lost_frac": 0.0
+  },
+  {
+    "edge_id": "e019",
+    "from_airport": "CLO",
+    "to_airport": "ADZ",
+    "bag_count": 660,
+    "avg_weight_kg": 19.24,
+    "lost_frac": 0.0197
+  },
+  {
+    "edge_id": "e020",
+    "from_airport": "CLO",
+    "to_airport": "BAQ",
+    "bag_count": 1349,
+    "avg_weight_kg": 19.38,
+    "lost_frac": 0.0208
+  },
+  {
+    "edge_id": "e021",
+    "from_airport": "CLO",
+    "to_airport": "BOG",
+    "bag_count": 6576,
+    "avg_weight_kg": 19.54,
+    "lost_frac": 0.0024
+  },
+  {
+    "edge_id": "e022",
+    "from_airport": "CLO",
+    "to_airport": "MDE",
+    "bag_count": 796,
+    "avg_weight_kg": 19.3,
+    "lost_frac": 0.0188
+  },
+  {
+    "edge_id": "e023",
+    "from_airport": "CLO",
+    "to_airport": "MEO",
+    "bag_count": 443,
+    "avg_weight_kg": 19.67,
+    "lost_frac": 0.0135
+  },
+  {
+    "edge_id": "e024",
+    "from_airport": "CLO",
+    "to_airport": "UIO",
+    "bag_count": 1682,
+    "avg_weight_kg": 19.17,
+    "lost_frac": 0.0351
+  },
+  {
+    "edge_id": "e025",
+    "from_airport": "CTG",
+    "to_airport": "BOG",
+    "bag_count": 2381,
+    "avg_weight_kg": 19.32,
+    "lost_frac": 0.0042
+  },
+  {
+    "edge_id": "e026",
+    "from_airport": "CTG",
+    "to_airport": "MDE",
+    "bag_count": 430,
+    "avg_weight_kg": 19.13,
+    "lost_frac": 0.007
+  },
+  {
+    "edge_id": "e027",
+    "from_airport": "CTG",
+    "to_airport": "MEO",
+    "bag_count": 1454,
+    "avg_weight_kg": 19.66,
+    "lost_frac": 0.0172
+  },
+  {
+    "edge_id": "e028",
+    "from_airport": "CTG",
+    "to_airport": "PEI",
+    "bag_count": 1567,
+    "avg_weight_kg": 19.49,
+    "lost_frac": 0.0332
+  },
+  {
+    "edge_id": "e029",
+    "from_airport": "CTG",
+    "to_airport": "UIO",
+    "bag_count": 676,
+    "avg_weight_kg": 19.48,
+    "lost_frac": 0.0325
+  },
+  {
+    "edge_id": "e030",
+    "from_airport": "FLL",
+    "to_airport": "BOG",
+    "bag_count": 1768,
+    "avg_weight_kg": 19.49,
+    "lost_frac": 0.0
+  },
+  {
+    "edge_id": "e031",
+    "from_airport": "JFK",
+    "to_airport": "BOG",
+    "bag_count": 1194,
+    "avg_weight_kg": 19.02,
+    "lost_frac": 0.0075
+  },
+  {
+    "edge_id": "e032",
+    "from_airport": "LIM",
+    "to_airport": "BOG",
+    "bag_count": 2073,
+    "avg_weight_kg": 19.48,
+    "lost_frac": 0.0058
+  },
+  {
+    "edge_id": "e033",
+    "from_airport": "MAD",
+    "to_airport": "BOG",
+    "bag_count": 4463,
+    "avg_weight_kg": 19.46,
+    "lost_frac": 0.0045
+  },
+  {
+    "edge_id": "e034",
+    "from_airport": "MDE",
+    "to_airport": "BAQ",
+    "bag_count": 1371,
+    "avg_weight_kg": 19.46,
+    "lost_frac": 0.0197
+  },
+  {
+    "edge_id": "e035",
+    "from_airport": "MDE",
+    "to_airport": "BOG",
+    "bag_count": 12591,
+    "avg_weight_kg": 19.62,
+    "lost_frac": 0.0008
+  },
+  {
+    "edge_id": "e036",
+    "from_airport": "MDE",
+    "to_airport": "CLO",
+    "bag_count": 1687,
+    "avg_weight_kg": 19.62,
+    "lost_frac": 0.0308
+  },
+  {
+    "edge_id": "e037",
+    "from_airport": "MDE",
+    "to_airport": "CTG",
+    "bag_count": 527,
+    "avg_weight_kg": 19.22,
+    "lost_frac": 0.0095
+  },
+  {
+    "edge_id": "e038",
+    "from_airport": "MDE",
+    "to_airport": "MEO",
+    "bag_count": 1542,
+    "avg_weight_kg": 19.34,
+    "lost_frac": 0.0344
+  },
+  {
+    "edge_id": "e039",
+    "from_airport": "MDE",
+    "to_airport": "PEI",
+    "bag_count": 1118,
+    "avg_weight_kg": 19.76,
+    "lost_frac": 0.025
+  },
+  {
+    "edge_id": "e040",
+    "from_airport": "MEO",
+    "to_airport": "ADZ",
+    "bag_count": 2320,
+    "avg_weight_kg": 19.66,
+    "lost_frac": 0.0259
+  },
+  {
+    "edge_id": "e041",
+    "from_airport": "MEO",
+    "to_airport": "BOG",
+    "bag_count": 1939,
+    "avg_weight_kg": 19.52,
+    "lost_frac": 0.0227
+  },
+  {
+    "edge_id": "e042",
+    "from_airport": "MEO",
+    "to_airport": "CTG",
+    "bag_count": 731,
+    "avg_weight_kg": 19.43,
+    "lost_frac": 0.0342
+  },
+  {
+    "edge_id": "e043",
+    "from_airport": "MEO",
+    "to_airport": "MDE",
+    "bag_count": 2104,
+    "avg_weight_kg": 19.63,
+    "lost_frac": 0.0109
+  },
+  {
+    "edge_id": "e044",
+    "from_airport": "MEO",
+    "to_airport": "PEI",
+    "bag_count": 1502,
+    "avg_weight_kg": 19.7,
+    "lost_frac": 0.0293
+  },
+  {
+    "edge_id": "e045",
+    "from_airport": "MEO",
+    "to_airport": "UIO",
+    "bag_count": 2192,
+    "avg_weight_kg": 19.5,
+    "lost_frac": 0.0269
+  },
+  {
+    "edge_id": "e046",
+    "from_airport": "MEX",
+    "to_airport": "BOG",
+    "bag_count": 1618,
+    "avg_weight_kg": 19.73,
+    "lost_frac": 0.0019
+  },
+  {
+    "edge_id": "e047",
+    "from_airport": "MIA",
+    "to_airport": "BOG",
+    "bag_count": 4734,
+    "avg_weight_kg": 19.64,
+    "lost_frac": 0.0
+  },
+  {
+    "edge_id": "e048",
+    "from_airport": "PEI",
+    "to_airport": "CLO",
+    "bag_count": 543,
+    "avg_weight_kg": 19.52,
+    "lost_frac": 0.035
+  },
+  {
+    "edge_id": "e049",
+    "from_airport": "PEI",
+    "to_airport": "MDE",
+    "bag_count": 1204,
+    "avg_weight_kg": 19.53,
+    "lost_frac": 0.0141
+  },
+  {
+    "edge_id": "e050",
+    "from_airport": "PEI",
+    "to_airport": "MEO",
+    "bag_count": 673,
+    "avg_weight_kg": 20.15,
+    "lost_frac": 0.0327
+  },
+  {
+    "edge_id": "e051",
+    "from_airport": "PEI",
+    "to_airport": "UIO",
+    "bag_count": 1450,
+    "avg_weight_kg": 19.35,
+    "lost_frac": 0.0048
+  },
+  {
+    "edge_id": "e052",
+    "from_airport": "PTY",
+    "to_airport": "BOG",
+    "bag_count": 3326,
+    "avg_weight_kg": 19.5,
+    "lost_frac": 0.003
+  },
+  {
+    "edge_id": "e053",
+    "from_airport": "SAO",
+    "to_airport": "BOG",
+    "bag_count": 973,
+    "avg_weight_kg": 19.22,
+    "lost_frac": 0.0072
+  },
+  {
+    "edge_id": "e054",
+    "from_airport": "UIO",
+    "to_airport": "ADZ",
+    "bag_count": 1583,
+    "avg_weight_kg": 19.57,
+    "lost_frac": 0.0057
+  },
+  {
+    "edge_id": "e055",
+    "from_airport": "UIO",
+    "to_airport": "BAQ",
+    "bag_count": 2162,
+    "avg_weight_kg": 19.79,
+    "lost_frac": 0.0056
+  },
+  {
+    "edge_id": "e056",
+    "from_airport": "UIO",
+    "to_airport": "PEI",
+    "bag_count": 966,
+    "avg_weight_kg": 19.51,
+    "lost_frac": 0.0083
+  }
+]

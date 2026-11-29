@@ -1,0 +1,154 @@
+[
+  {
+    "airport_id": "ADZ",
+    "out_bag_count": 5108,
+    "in_bag_count": 5319,
+    "net_flow": 211,
+    "avg_weight_kg": 19.41,
+    "lost_frac": 0.0217
+  },
+  {
+    "airport_id": "ATL",
+    "out_bag_count": 1013,
+    "in_bag_count": 0,
+    "net_flow": -1013,
+    "avg_weight_kg": 19.43,
+    "lost_frac": 0.0
+  },
+  {
+    "airport_id": "BAQ",
+    "out_bag_count": 12439,
+    "in_bag_count": 6062,
+    "net_flow": -6377,
+    "avg_weight_kg": 19.55,
+    "lost_frac": 0.0133
+  },
+  {
+    "airport_id": "BOG",
+    "out_bag_count": 6222,
+    "in_bag_count": 55325,
+    "net_flow": 49103,
+    "avg_weight_kg": 19.29,
+    "lost_frac": 0.0238
+  },
+  {
+    "airport_id": "CCS",
+    "out_bag_count": 2850,
+    "in_bag_count": 0,
+    "net_flow": -2850,
+    "avg_weight_kg": 19.42,
+    "lost_frac": 0.0
+  },
+  {
+    "airport_id": "CLO",
+    "out_bag_count": 11506,
+    "in_bag_count": 3977,
+    "net_flow": -7529,
+    "avg_weight_kg": 19.44,
+    "lost_frac": 0.0119
+  },
+  {
+    "airport_id": "CTG",
+    "out_bag_count": 6508,
+    "in_bag_count": 3911,
+    "net_flow": -2597,
+    "avg_weight_kg": 19.44,
+    "lost_frac": 0.0172
+  },
+  {
+    "airport_id": "FLL",
+    "out_bag_count": 1768,
+    "in_bag_count": 0,
+    "net_flow": -1768,
+    "avg_weight_kg": 19.49,
+    "lost_frac": 0.0
+  },
+  {
+    "airport_id": "JFK",
+    "out_bag_count": 1194,
+    "in_bag_count": 0,
+    "net_flow": -1194,
+    "avg_weight_kg": 19.02,
+    "lost_frac": 0.0075
+  },
+  {
+    "airport_id": "LIM",
+    "out_bag_count": 2073,
+    "in_bag_count": 0,
+    "net_flow": -2073,
+    "avg_weight_kg": 19.48,
+    "lost_frac": 0.0058
+  },
+  {
+    "airport_id": "MAD",
+    "out_bag_count": 4463,
+    "in_bag_count": 0,
+    "net_flow": -4463,
+    "avg_weight_kg": 19.46,
+    "lost_frac": 0.0045
+  },
+  {
+    "airport_id": "MDE",
+    "out_bag_count": 18836,
+    "in_bag_count": 4987,
+    "net_flow": -13849,
+    "avg_weight_kg": 19.58,
+    "lost_frac": 0.0093
+  },
+  {
+    "airport_id": "MEO",
+    "out_bag_count": 10788,
+    "in_bag_count": 7711,
+    "net_flow": -3077,
+    "avg_weight_kg": 19.59,
+    "lost_frac": 0.0236
+  },
+  {
+    "airport_id": "MEX",
+    "out_bag_count": 1618,
+    "in_bag_count": 0,
+    "net_flow": -1618,
+    "avg_weight_kg": 19.73,
+    "lost_frac": 0.0019
+  },
+  {
+    "airport_id": "MIA",
+    "out_bag_count": 4734,
+    "in_bag_count": 0,
+    "net_flow": -4734,
+    "avg_weight_kg": 19.64,
+    "lost_frac": 0.0
+  },
+  {
+    "airport_id": "PEI",
+    "out_bag_count": 3870,
+    "in_bag_count": 7409,
+    "net_flow": 3539,
+    "avg_weight_kg": 19.57,
+    "lost_frac": 0.0168
+  },
+  {
+    "airport_id": "PTY",
+    "out_bag_count": 3326,
+    "in_bag_count": 0,
+    "net_flow": -3326,
+    "avg_weight_kg": 19.5,
+    "lost_frac": 0.003
+  },
+  {
+    "airport_id": "SAO",
+    "out_bag_count": 973,
+    "in_bag_count": 0,
+    "net_flow": -973,
+    "avg_weight_kg": 19.22,
+    "lost_frac": 0.0072
+  },
+  {
+    "airport_id": "UIO",
+    "out_bag_count": 4711,
+    "in_bag_count": 9299,
+    "net_flow": 4588,
+    "avg_weight_kg": 19.66,
+    "lost_frac": 0.0062
+  }
+]
